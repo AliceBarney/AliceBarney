@@ -1,16 +1,15 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm AliceBarney
 
-<!--
-**AliceBarney/AliceBarney** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer focused on AliceBarney and clean tooling.
 
-Here are some ideas to get you started:
+### Currently working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building and documenting small projects.
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AliceBarney&theme=onedark" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AliceBarney&layout=compact&theme=onedark" height="150" />
+
+<img src="https://streak-stats.demolab.com?user=AliceBarney&theme=onedark&hide_border=true" height="150" />
+
